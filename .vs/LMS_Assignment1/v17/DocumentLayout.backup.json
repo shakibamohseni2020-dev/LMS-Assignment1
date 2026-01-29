@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shaki\\OneDrive\\Desktop\\ASP.Net\\LMS_Assignment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D447495-0B7E-4D0A-AC92-CC58E6C3BB4B}|LMS_Assignment1\\LMS_Assignment1.csproj|c:\\users\\shaki\\onedrive\\desktop\\asp.net\\lms_assignment1\\lms_assignment1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D447495-0B7E-4D0A-AC92-CC58E6C3BB4B}|LMS_Assignment1\\LMS_Assignment1.csproj|solutionrelative:lms_assignment1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shaki\\OneDrive\\Desktop\\ASP.Net\\LMS_Assignment1\\LMS_Assignment1\\Program.cs",
+              "RelativeDocumentMoniker": "LMS_Assignment1\\Program.cs",
+              "ToolTip": "C:\\Users\\shaki\\OneDrive\\Desktop\\ASP.Net\\LMS_Assignment1\\LMS_Assignment1\\Program.cs",
+              "RelativeToolTip": "LMS_Assignment1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T21:29:45.845Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
